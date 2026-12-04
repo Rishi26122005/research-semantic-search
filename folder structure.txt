@@ -1,0 +1,18 @@
+research-semantic-search/
+│
+├── data/
+│   └── papers/
+│
+├── vector_store/
+│
+├── src/
+│   ├── pdf_loader.py
+│   ├── chunker.py
+│   ├── embeddings.py
+│   ├── vector_store.py
+│   ├── retriever.py
+│   └── main.py
+│
+├── requirements.txt
+├── README.md
+└── .gitignore
