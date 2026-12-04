@@ -1,5 +1,6 @@
 
-import fitz
+import pymupdf
+# import fitz
 import os
 
 
@@ -19,7 +20,7 @@ def extract_pdf_text(pdf_path):
 
     filename = os.path.basename(pdf_path)
 
-    pdf = fitz.open(pdf_path)
+    pdf = pymupdf.open(pdf_path)
 
     # Extract title from PDF metadata
     metadata = pdf.metadata
